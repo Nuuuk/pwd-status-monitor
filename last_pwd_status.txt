@@ -1,8 +1,8 @@
-PWD_AS_OF_DATE: 10/31/2026
+PWD_AS_OF_DATE: 11/30/2026
 OEWS_RECEIPT_DATE:
-  CW-1: September 2026
-  H-1B: July 2026
-  H-2B: September 2026
+  CW-1: October 2026
+  H-1B: August 2026
+  H-2B: October 2026
   PERM: August 2026
 NON_OEWS_RECEIPT_DATE:
   CW-1: --
@@ -11,9 +11,9 @@ NON_OEWS_RECEIPT_DATE:
   PERM: July 2026
 REDETERMINATIONS:
   H-1B: September 2026
-  PERM: August 2026
+  PERM: September 2026
 CENTER_DIRECTOR_REVIEWS:
-  CW-1: September 2026
+  CW-1: --
   H-1B: October 2026
   H-2B: September 2026
   PERM: September 2026
